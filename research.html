@@ -12,6 +12,29 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+<style>
+.rsch h2 { margin-bottom: 0; }
+.rsch .yrs { white-space: nowrap; }
+.rsch .item { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 6px 28px; align-items: center; padding: 28px 0; border-bottom: 1px solid var(--rule); }
+.rsch h2 + .jmp { margin-top: 20px; }
+.rsch .item.last { border-bottom: none; }
+.rsch .pic img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.rsch .item h3 { font-size: 22px; font-weight: 600; line-height: 1.3; margin: 0 0 3px; }
+.rsch .item h3 a { color: var(--text); }
+.rsch .item h3 a:hover { color: var(--link); text-decoration: none; }
+.rsch .item .meta { font-size: 16px; color: var(--muted); }
+.rsch .item p.intro { line-height: 1.55; margin: 9px 0 0; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.rsch .jmp { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 0 28px; align-items: center; padding: 24px; }
+.rsch .jmp .title { font-size: 22px; line-height: 1.3; margin-bottom: 0; }
+.rsch .jmp p { font-size: 17.5px; line-height: 1.55; }
+.rsch .jmp summary { font-size: 17.5px; }
+.rsch .jmp .jmp-abs { grid-column: 1 / -1; margin-top: 12px; }
+@media (max-width: 640px) {
+  .rsch .item, .rsch .jmp { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .rsch .jmp { padding: 18px; }
+  .rsch .jmp .jmp-abs { margin-top: 0; }
+}
+</style>
 </head>
 <body>
 <header class="bar">
@@ -28,12 +51,13 @@
   </div>
 </header>
 
-<main class="page">
+<main class="page rsch">
   <h1>Research</h1>
   <p class="lead">Economic development · International economics · Political economy · Chinese economy</p>
 
   <h2>Job Market Paper</h2>
   <div class="jmp">
+    <div class="pic"><img src="research-img/labor-terms-of-trade.svg" alt="" width="480" height="320"></div>
     <div class="title">All Labors Are Equal, But Some Are More “Equal” Than Others: Labor Terms of Trade and the Capitalist World-System</div>
     <details class="jmp-abs"><summary></summary>
       <p>Despite the importance of the labor terms of trade as a concept for both classical political economy and conventional international trade theory, there has been virtually no systematic empirical study of worldwide labor terms of trade. This paper makes a new contribution in this field by conducting a comprehensive study of country-level labor terms of trade for the period 1990 to 2017 using multi-regional input-output tables and examining the global pattern of distribution of labor terms of trade. I find that distinct structural layers can be identified in the global hierarchy of labor terms of trade. In the 1990s and early 2000s, most countries remained in the same structural layer, and some countries in the middle layer experienced downward mobility. During the decade after the global financial crisis, the global structural layers underwent some transformation, and there was upward mobility for countries in the bottom and the lower-middle layers. These developments may have reflected the changing institutional dynamics of the capitalist world-system. </p>
@@ -41,45 +65,66 @@
   </div>
 
   <h2>Publications</h2>
-  <div class="paper">
-    <div class="title"><a href="https://doi.org/10.1177/04866134261447586">Gradualism and Structural Adjustment in the Chinese Political Economy</a></div>
-    <div class="meta">with Zhun Xu · <em>Review of Radical Political Economics</em>, 2026</div>
-    <details><summary></summary><div class="abs">China’s reforms combined an overwhelmingly gradual transition with geographically concentrated episodes of shock-style restructuring. The severity of adjustment reflected pre-reform industrialization and class relations, and provinces exposed to more concentrated restructuring did not subsequently grow faster.</div></details>
-  </div>
-  <div class="paper">
-    <div class="title"><a href="https://doi.org/10.1080/10971475.2024.2335577">Breaking the Curse of “the Last Generation”: Employment Structure and China’s Population Crisis</a></div>
-    <div class="meta">with Han Cheng · <em>The Chinese Economy</em>, 2024</div>
-    <details><summary></summary><div class="abs">Using provincial panel data from 1990 to 2021, we link China’s fertility decline to the organization of social reproduction. Formal-sector employment is positively and robustly associated with birth rates.</div></details>
-  </div>
-  <div class="paper">
-    <div class="title"><a href="https://monthlyreview.org/articles/surplus-absorption-secular-stagnation-and-the-transition-to-socialism-contradictions-of-the-u-s-and-the-chinese-economies-since-2000/">Surplus Absorption, Secular Stagnation, and the Transition to Socialism: Contradictions of the U.S. and the Chinese Economies since 2000</a></div>
-    <div class="meta">with Minqi Li · <em>Monthly Review</em>, 2024</div>
-    <details><summary></summary><div class="abs">We compare surplus absorption in the United States and China since 2000. The U.S. has increasingly relied on government deficits, which may prove unsustainable, while China has relied heavily on investment.</div></details>
-  </div>
-  <div class="paper">
-    <div class="title"><a href="https://www.taylorfrancis.com/chapters/edit/10.4324/9781003327448-17/us-sanctions-chinese-political-economy-zhun-xu-lingyi-wei">The US Sanctions and the Chinese Political Economy</a></div>
-    <div class="meta">with Zhun Xu · <em>Routledge Handbook of the Political Economy of Sanctions</em>, 2023</div>
-    <details><summary></summary><div class="abs">Renewed U.S. sanctions have drawn mixed reactions in China: liberals defend the U.S.-led order, nationalists rally behind Chinese firms, and leftists call for delinking from neoliberal globalization. Beijing has pushed back but has not fundamentally changed U.S.–China economic ties.</div></details>
-  </div>
+  <article class="item">
+    <a class="pic" href="https://doi.org/10.1177/04866134261447586" tabindex="-1" aria-hidden="true"><img src="research-img/gradualism.svg" alt="" width="480" height="320"></a>
+    <div>
+      <h3><a href="https://doi.org/10.1177/04866134261447586">Gradualism and Structural Adjustment in the Chinese Political Economy</a></h3>
+      <div class="meta">with Zhun Xu · <em>Review of Radical Political Economics</em>, 2026</div>
+      <p class="intro">China’s reforms combined an overwhelmingly gradual transition with geographically concentrated episodes of shock-style restructuring. The severity of adjustment reflected pre-reform industrialization and class relations, and provinces exposed to more concentrated restructuring did not subsequently grow faster.</p>
+    </div>
+  </article>
+  <article class="item">
+    <a class="pic" href="https://doi.org/10.1080/10971475.2024.2335577" tabindex="-1" aria-hidden="true"><img src="research-img/last-generation.svg" alt="" width="480" height="320"></a>
+    <div>
+      <h3><a href="https://doi.org/10.1080/10971475.2024.2335577">Breaking the Curse of “the Last Generation”: Employment Structure and China’s Population Crisis</a></h3>
+      <div class="meta">with Han Cheng · <em>The Chinese Economy</em>, 2024</div>
+      <p class="intro">Using provincial panel data from 1990 to 2021, we link China’s fertility decline to the organization of social reproduction. Formal-sector employment is positively and robustly associated with birth rates.</p>
+    </div>
+  </article>
+  <article class="item">
+    <a class="pic" href="https://monthlyreview.org/articles/surplus-absorption-secular-stagnation-and-the-transition-to-socialism-contradictions-of-the-u-s-and-the-chinese-economies-since-2000/" tabindex="-1" aria-hidden="true"><img src="research-img/surplus-absorption.svg" alt="" width="480" height="320"></a>
+    <div>
+      <h3><a href="https://monthlyreview.org/articles/surplus-absorption-secular-stagnation-and-the-transition-to-socialism-contradictions-of-the-u-s-and-the-chinese-economies-since-2000/">Surplus Absorption, Secular Stagnation, and the Transition to Socialism: Contradictions of the U.S. and the Chinese Economies since 2000</a></h3>
+      <div class="meta">with Minqi Li · <em>Monthly Review</em>, 2024</div>
+      <p class="intro">We compare surplus absorption in the United States and China since 2000. The U.S. has increasingly relied on government deficits, which may prove unsustainable, while China has relied heavily on investment.</p>
+    </div>
+  </article>
+  <article class="item last">
+    <a class="pic" href="https://www.taylorfrancis.com/chapters/edit/10.4324/9781003327448-17/us-sanctions-chinese-political-economy-zhun-xu-lingyi-wei" tabindex="-1" aria-hidden="true"><img src="research-img/sanctions.svg" alt="" width="480" height="320"></a>
+    <div>
+      <h3><a href="https://www.taylorfrancis.com/chapters/edit/10.4324/9781003327448-17/us-sanctions-chinese-political-economy-zhun-xu-lingyi-wei">The US Sanctions and the Chinese Political Economy</a></h3>
+      <div class="meta">with Zhun Xu · <em>Routledge Handbook of the Political Economy of Sanctions</em>, 2023</div>
+      <p class="intro">Renewed U.S. sanctions have drawn mixed reactions in China: liberals defend the U.S.-led order, nationalists rally behind Chinese firms, and leftists call for delinking from neoliberal globalization. Beijing has pushed back but has not fundamentally changed U.S.–China economic ties.</p>
+    </div>
+  </article>
 
   <h2>Revise &amp; Resubmit</h2>
-  <div class="paper">
-    <div class="title">Counting the Zones of the Capitalist World-System: New Evidence on the Global Income Hierarchy, 1950–2023</div>
-    <div class="meta"><em>Journal of World-Systems Research</em></div>
-  </div>
+  <article class="item last">
+    <div class="pic"><img src="research-img/counting-zones.svg" alt="" width="480" height="320"></div>
+    <div>
+      <h3>Counting the Zones of the Capitalist World-System: New Evidence on Global Income Distribution, <span class="yrs">1950–2025</span></h3>
+      <div class="meta"><em>Journal of World-Systems Research</em></div>
+    </div>
+  </article>
 
   <h2>Work in Progress</h2>
-  <div class="paper">
-    <div class="title">Measuring the Hierarchy of Global Capitalism</div>
-    <details><summary></summary><div class="abs">Using an index benchmarked to the income of four classical imperial powers, I find the world hierarchy has been strikingly stable since 1950: only twelve economies reached the top layer in six decades.</div></details>
-  </div>
-  <div class="paper">
-    <div class="title">Can China Overcome the Semi-Peripheral Trap?</div>
-  </div>
+  <article class="item">
+    <div class="pic"><img src="research-img/measuring-hierarchy.svg" alt="" width="480" height="320"></div>
+    <div>
+      <h3>Measuring the Hierarchy of Global Capitalism</h3>
+      <p class="intro">Using an index benchmarked to the income of four classical imperial powers, I find the world hierarchy has been strikingly stable since 1950: only twelve economies reached the top layer in six decades.</p>
+    </div>
+  </article>
+  <article class="item last">
+    <div class="pic"><img src="research-img/semi-peripheral-trap.svg" alt="" width="480" height="320"></div>
+    <div>
+      <h3>Can China Overcome the Semi-Peripheral Trap?</h3>
+    </div>
+  </article>
 
   <p class="note">I also translate and edit for the People’s Food Sovereignty Network. See <a href="food.html">Political Economy of Food</a>.</p>
 </main>
-<footer>Lingyi Wei · Department of Economics, University of Utah · Last updated October 2026</footer>
+<footer>Lingyi Wei · Department of Economics, University of Utah · Last updated December 2026</footer>
 <button type="button" class="totop" id="totop" aria-label="Back to top" title="Back to top">↑</button>
 <script>
 (function () {
