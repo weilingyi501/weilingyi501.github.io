@@ -13,15 +13,21 @@
   <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 <style>
-.res .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 8px; }
-@media (max-width: 720px) { .res .cards { grid-template-columns: 1fr; } }
-.res a.card { display: block; border: 1px solid var(--rule); border-radius: 14px; padding: 22px 22px 20px; background: #fff; color: var(--text); box-shadow: 0 1px 3px rgba(0,0,0,.04); transition: box-shadow .15s, transform .15s; }
-.res a.card:hover { text-decoration: none; box-shadow: 0 6px 18px rgba(2,62,138,.12); transform: translateY(-2px); }
-.res .kind { font-size: 12.5px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--link); }
-.res .card h2 { font-size: 22px; margin: 6px 0 8px; padding: 0; border: none; }
-.res .card p { margin: 0 0 12px; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
-.res .card ul { margin: 0 0 12px; padding-left: 18px; color: var(--muted); font-size: 16px; }
-.res .go { font-weight: 600; color: var(--link); }
+.res .items { margin-top: 26px; border-top: 1px solid var(--rule); }
+.res .item { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 28px; align-items: center; padding: 28px 0; border-bottom: 1px solid var(--rule); }
+.res .pic { display: block; }
+.res .pic img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.res .item h2 { font-size: 22px; line-height: 1.3; margin: 0 0 3px; padding: 0; border: none; }
+.res .item h2 a { color: var(--text); }
+.res .item h2 a:hover { color: var(--link); text-decoration: none; }
+.res .meta { font-size: 16px; color: var(--muted); margin: 0 0 9px; }
+.res .meta b { font-weight: 600; color: var(--link); }
+.res .item p.intro { margin: 0 0 10px; line-height: 1.55; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.res .go a { font-weight: 600; }
+.res .go a + a { margin-left: 14px; padding-left: 14px; border-left: 1px solid var(--rule); }
+@media (max-width: 640px) {
+  .res .item { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+}
 </style>
 </head>
 <body>
@@ -43,75 +49,61 @@
   <h1>Resources</h1>
   <p class="lead">Teaching materials I have built for courses I teach and courses I hope to teach.</p>
 
-  <div class="cards">
-    <a class="card" href="het/index.html">
-      <div class="kind">Course in development</div>
-      <h2>History of Economic Thought</h2>
-      <p>A course of twenty-five topics from mercantilism to the economics of the twenty-first century, following each school of thought through the historical conditions that produced it.</p>
-      <ul>
-        <li>Interactive timeline of schools of thought</li>
-        <li>Topic-by-topic outline with historical context and readings</li>
-        <li>Twenty-five topics, each with its own module page and interactive models, from the mercantilists to feminist, ecological, and post-Keynesian economics today</li>
-      </ul>
-      <span class="go">Open the course →</span>
-    </a>
-    <a class="card" href="trade/index.html">
-      <div class="kind">Course in development</div>
-      <h2>Theories of International Trade</h2>
-      <p>A course of twenty-five topics on why nations trade, who gains, and whether trade helps poorer countries catch up, from the mercantilists to global value chains.</p>
-      <ul>
-        <li>Interactive timeline of trade theories, colored by tradition or by stance on free trade</li>
-        <li>Topic-by-topic outline with historical context and readings</li>
-        <li>Module pages with interactive models, from comparative advantage to unequal exchange</li>
-      </ul>
-      <span class="go">Open the course →</span>
-    </a>
-    <a class="card" href="economics/index.html">
-      <div class="kind">Course in development</div>
-      <h2>Introduction to Economics: History, Theory, and Policy</h2>
-      <p>A first course in economics in thirty-four topics, from the history of economic systems and ideas to microeconomics, macroeconomics, and the world economy.</p>
-      <ul>
-        <li>Topic-by-topic outline with context, core ideas, and readings</li>
-        <li>Standard models set beside other explanations of the same questions</li>
-        <li>Module pages with interactive models for all thirty-four topics</li>
-        <li>In English and Chinese</li>
-      </ul>
-      <span class="go">Open the course →</span>
-    </a>
-    <a class="card" href="capitalism/index.html">
-      <div class="kind">Course in development</div>
-      <h2>Capitalism: Institutions and Ideologies</h2>
-      <p>A course of fifteen topics built around E. K. Hunt’s <em>Property and Prophets</em>, following the history of capitalism together with the ideas that defended and opposed it, from feudal Europe to the present.</p>
-      <ul>
-        <li>Interactive timeline of ideologies, colored by tradition or by stance on capitalism</li>
-        <li>Topic-by-topic outline with historical context and readings</li>
-        <li>Module pages with interactive models and exercises, and notes on where later scholarship disagrees</li>
-      </ul>
-      <span class="go">Open the course →</span>
-    </a>
-    <a class="card" href="asian-studies/index.html">
-      <div class="kind">Course in development</div>
-      <h2>Introduction to Asian Studies</h2>
-      <p>A thirteen-week course that follows people, goods, beliefs, and ideas across Asia, from the Silk Roads and the spice trade to colonial rule, revolution, factory work, and everyday life.</p>
-      <ul>
-        <li>A story, a map, a short clip, and one source to read closely in most weeks</li>
-        <li>Week-by-week schedule with historical background, discussion questions, and readings</li>
-        <li>Learning goals, course materials, and assignments</li>
-      </ul>
-      <span class="go">Open the course →</span>
-    </a>
-    <a class="card" href="sixties/index.html">
-      <div class="kind">Column</div>
-      <h2>The Sixties Generation</h2>
-      <p>Profiles of the economists and social scientists shaped by decolonization and the revolutions of the 1960s, who rethought development, empire, and liberation from the standpoint of the world economy’s periphery.</p>
-      <ul>
-        <li>Forerunners of the <em>Monthly Review</em> circle: Baran, Sweezy, and Magdoff</li>
-        <li>Frank, Amin, Emmanuel, Wallerstein, Arrighi, dos Santos, and Rodney</li>
-        <li>The American wing: Hymer, Bowles and Gintis, Weisskopf, Sherman, Hunt, and the founding of URPE</li>
-        <li>Their lives, their work, and a short chronology, in English and Chinese</li>
-      </ul>
-      <span class="go">Read the profiles →</span>
-    </a>
+  <div class="items">
+    <article class="item">
+      <a class="pic" href="het/index.html" tabindex="-1" aria-hidden="true"><img src="resources-img/het.svg" alt="" width="480" height="320"></a>
+      <div>
+        <h2><a href="het/index.html">History of Economic Thought</a></h2>
+        <div class="meta"><b>Course in development</b> · 25 topics · In English and Chinese</div>
+        <p class="intro">A course of twenty-five topics from mercantilism to the economics of the twenty-first century, following each school of thought through the historical conditions that produced it.</p>
+        <div class="go"><a href="het/index.html">Open the course →</a><a href="het/zh/index.html" lang="zh-CN">中文版</a></div>
+      </div>
+    </article>
+    <article class="item">
+      <a class="pic" href="trade/index.html" tabindex="-1" aria-hidden="true"><img src="resources-img/trade.svg" alt="" width="480" height="320"></a>
+      <div>
+        <h2><a href="trade/index.html">Theories of International Trade</a></h2>
+        <div class="meta"><b>Course in development</b> · 25 topics · In English and Chinese</div>
+        <p class="intro">A course of twenty-five topics on why nations trade, who gains, and whether trade helps poorer countries catch up, from the mercantilists to global value chains.</p>
+        <div class="go"><a href="trade/index.html">Open the course →</a><a href="trade/zh/index.html" lang="zh-CN">中文版</a></div>
+      </div>
+    </article>
+    <article class="item">
+      <a class="pic" href="economics/index.html" tabindex="-1" aria-hidden="true"><img src="resources-img/economics.svg" alt="" width="480" height="320"></a>
+      <div>
+        <h2><a href="economics/index.html">Introduction to Economics: History, Theory, and Policy</a></h2>
+        <div class="meta"><b>Course in development</b> · 34 topics · In English and Chinese</div>
+        <p class="intro">A first course in economics in thirty-four topics, from the history of economic systems and ideas to microeconomics, macroeconomics, and the world economy.</p>
+        <div class="go"><a href="economics/index.html">Open the course →</a><a href="economics/zh/index.html" lang="zh-CN">中文版</a></div>
+      </div>
+    </article>
+    <article class="item">
+      <a class="pic" href="capitalism/index.html" tabindex="-1" aria-hidden="true"><img src="resources-img/capitalism.svg" alt="" width="480" height="320"></a>
+      <div>
+        <h2><a href="capitalism/index.html">Capitalism: Institutions and Ideologies</a></h2>
+        <div class="meta"><b>Course in development</b> · 15 topics · In English and Chinese</div>
+        <p class="intro">A course of fifteen topics built around E. K. Hunt’s <em>Property and Prophets</em>, following the history of capitalism together with the ideas that defended and opposed it, from feudal Europe to the present.</p>
+        <div class="go"><a href="capitalism/index.html">Open the course →</a><a href="capitalism/zh/index.html" lang="zh-CN">中文版</a></div>
+      </div>
+    </article>
+    <article class="item">
+      <a class="pic" href="asian-studies/index.html" tabindex="-1" aria-hidden="true"><img src="resources-img/asian-studies.svg" alt="" width="480" height="320"></a>
+      <div>
+        <h2><a href="asian-studies/index.html">Introduction to Asian Studies</a></h2>
+        <div class="meta"><b>Course in development</b> · 13 weeks · In English</div>
+        <p class="intro">A thirteen-week course that follows people, goods, beliefs, and ideas across Asia, from the Silk Roads and the spice trade to colonial rule, revolution, factory work, and everyday life.</p>
+        <div class="go"><a href="asian-studies/index.html">Open the course →</a></div>
+      </div>
+    </article>
+    <article class="item">
+      <a class="pic" href="sixties/index.html" tabindex="-1" aria-hidden="true"><img src="resources-img/sixties.svg" alt="" width="480" height="320"></a>
+      <div>
+        <h2><a href="sixties/index.html">The Sixties Generation</a></h2>
+        <div class="meta"><b>Column</b> · 16 profiles · In English and Chinese</div>
+        <p class="intro">Profiles of the economists and social scientists shaped by decolonization and the revolutions of the 1960s, who rethought development, empire, and liberation from the standpoint of the world economy’s periphery.</p>
+        <div class="go"><a href="sixties/index.html">Read the profiles →</a><a href="sixties/zh/index.html" lang="zh-CN">中文版</a></div>
+      </div>
+    </article>
   </div>
 </main>
 
